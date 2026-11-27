@@ -25,3 +25,9 @@ From the `simulation` folder, install requirements with `python -m pip install -
 
 ## Limitations
 Known map, synthetic RSSI, ideal grid motion, proximity-based offline scoring. The firmware is draft code; compilation, integrated operation and physical rescue performance are not verified. The demonstration video must be updated before representing it as a V4 result.
+- [Open Final Concept Note PDF](https://ishankumar2101.github.io/FRANSCUE-/docs/FRANSCUE_V4_Concept_Note.pdf)
+- [Download PDF - Alternative Link](https://raw.githubusercontent.com/ishankumar2101/FRANSCUE-/main/docs/FRANSCUE_V4_Concept_Note.pdf)
+- [Project Demonstration Video](https://github.com/ishankumar2101/FRANSCUE-/releases/tag/v1.0)
+- [Live Interactive Simulation](https://ishankumar2101.github.io/FRANSCUE-/)
+- [Simulation Evidence](evidence/)
+- [Hardware Source Code](firmware/)
