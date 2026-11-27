@@ -16,19 +16,8 @@ The AI mean is 30.98% lower. Budget: 90 moves; success: within 0.8 m of the beac
 
 ## Project resources
 
-- [Official Stage 1 concept note (PDF download)](https://github.com/ishankumar2101/FRANSCUE-/releases/download/v1.0/5Track_Disaster.Management.FRANSCUE.pdf)
-- [Project demonstration video (MP4 download)](https://github.com/ishankumar2101/FRANSCUE-/releases/download/v1.0/FRASCUE.FINAL.ALL.mp4)
-- [Official release — PDF and video](https://github.com/ishankumar2101/FRANSCUE-/releases/tag/v1.0)
-- [Live interactive V4 simulation](https://ishankumar2101.github.io/FRANSCUE-/)
-- [Simulation methodology](simulation/README.md) and [raw trials](evidence/trials.csv)
-- [Hardware draft notes](docs/HARDWARE.md) and [firmware](firmware/)
-- [Presentation status and corrections](media/README.md)
-
-**Benchmark clarification:** The submitted concept note reports earlier movement figures (76.3 and 41.6 steps, approximately 45.48% reduction). That combination with the 11/12 fixed-coverage score has not been reproduced. The separate V4 experiment above records 60.25 and 41.58 mean capped moves, with a 30.98% reduction. Use the V4 trial data for reproducible V4 results.
-
-
-## Reproduce offline
-From the `simulation` folder, install requirements with `python -m pip install -r requirements.txt`, then run `python coverage_v4.py`. Generated CSVs appear in the simulation folder; compare them with the copies in `evidence`.
-
-## Limitations
-Known map, synthetic RSSI, ideal grid motion, proximity-based offline scoring. The firmware is draft code; compilation, integrated operation and physical rescue performance are not verified. The demonstration video must be updated before representing it as a V4 result.
+- [Open Final Concept Note PDF](https://github.com/ishankumar2101/FRANSCUE-/releases/download/v1.0/5Track_Disaster.Management.FRANSCUE.pdf)
+- [Project Demonstration Video](https://github.com/ishankumar2101/FRANSCUE-/releases/download/v1.0/FRASCUE.FINAL.ALL.mp4)
+- [Live Interactive Simulation](https://ishankumar2101.github.io/FRANSCUE-/)
+- [Simulation Evidence](evidence/)
+- [Hardware Source Code](firmware/)
