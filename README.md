@@ -16,7 +16,8 @@ The AI mean is 30.98% lower. Budget: 90 moves; success: within 0.8 m of the beac
 
 ## Project resources
 
-- [Open Final Concept Note PDF](https://github.com/ishankumar2101/FRANSCUE-/releases/download/v1.0/5Track_Disaster.Management.FRANSCUE.pdf)
+- [Open Final Concept Note PDF](https://ishankumar2101.github.io/FRANSCUE-/docs/FRANSCUE_Final.pdf)
+- [Download Final Concept Note PDF](https://github.com/ishankumar2101/FRANSCUE-/releases/download/v1.0/5Track_Disaster.Management.FRANSCUE.pdf)
 - [Project Demonstration Video](https://github.com/ishankumar2101/FRANSCUE-/releases/download/v1.0/FRASCUE.FINAL.ALL.mp4)
 - [Live Interactive Simulation](https://ishankumar2101.github.io/FRANSCUE-/)
 - [Simulation Evidence](evidence/)
